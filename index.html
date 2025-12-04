@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Use - Motivational Quotes App</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .container {
+            background-color: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            margin-top: 20px;
+        }
+        
+        /* Header styles */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #4CAF50;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+        
+        .last-updated {
+            text-align: right;
+            color: #7f8c8d;
+            font-style: italic;
+            margin-bottom: 30px;
+            font-size: 0.9rem;
+        }
+        
+        /* Content styles */
+        h2 {
+            color: #3498db;
+            font-size: 1.8rem;
+            margin: 30px 0 15px 0;
+            padding-top: 10px;
+            border-top: 1px solid #eee;
+        }
+        
+        h3 {
+            color: #2c3e50;
+            font-size: 1.3rem;
+            margin: 20px 0 10px 0;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            color: #444;
+        }
+        
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 20px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+            color: #444;
+        }
+        
+        strong {
+            color: #2c3e50;
+            font-weight: 600;
+        }
+        
+        /* Important sections */
+        .important {
+            background-color: #fffde7;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .important h3 {
+            color: #ff9800;
+            margin-top: 0;
+        }
+        
+        /* Premium Features Section */
+        .premium-section {
+            background-color: #e8f5e9;
+            border: 2px solid #4CAF50;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .premium-section h3 {
+            color: #2e7d32;
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .benefit-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .benefit-card h4 {
+            color: #2e7d32;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        /* Agreement section */
+        .agreement {
+            background-color: #f5f5f5;
+            border: 2px solid #607d8b;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        /* Copyright and Fair Use Section */
+        .copyright-section {
+            background-color: #fff3e0;
+            border: 2px solid #ff9800;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .copyright-section h3 {
+            color: #ef6c00;
+        }
+        
+        /* Footer styles */
+        footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        .contact-info {
+            background-color: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+        
+        .contact-info h3 {
+            color: #1565c0;
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            h3 {
+                font-size: 1.2rem;
+            }
+        }
+        
+        /* Links */
+        a {
+            color: #3498db;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        a:hover {
+            color: #2980b9;
+            text-decoration: underline;
+        }
+        
+        /* Back button */
+        .back-button {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-bottom: 20px;
+            transition: background-color 0.3s ease;
+        }
+        
+        .back-button:hover {
+            background-color: #45a049;
+            text-decoration: none;
+            color: white;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Terms of Use</h1>
+            <p class="subtitle">Motivational Quotes App</p>
+            <div class="last-updated">Last Updated: <span id="current-date">January 1, 2024</span></div>
+        </header>
+        
+        <div class="important">
+            <p><strong>PLEASE READ THESE TERMS OF USE CAREFULLY BEFORE USING OUR APP.</strong></p>
+            <p>By downloading, installing, or using the Motivational Quotes App, you agree to be bound by these Terms of Use. If you do not agree to these terms, please do not use our app.</p>
+        </div>
+        
+        <h2>1. Acceptance of Terms</h2>
+        <p>These Terms of Use ("Terms") constitute a legally binding agreement between you ("User", "you", or "your") and JoshTechApps ("Company", "we", "us", or "our") regarding your use of the Motivational Quotes mobile application (the "App").</p>
+        
+        <h2>2. App Description</h2>
+        <p>The Motivational Quotes App provides:</p>
+        <ul>
+            <li>Daily motivational and inspirational quotes</li>
+            <li>Collection of categorized quotes for different moods and situations</li>
+            <li>Premium themes and wallpapers (available through in-app purchase)</li>
+            <li>Wallpaper customization features</li>
+            <li>Favorites and sharing capabilities</li>
+        </ul>
+        
+        <div class="premium-section">
+            <h2>3. Premium Features and Benefits</h2>
+            <p>By purchasing any premium plan (6-month, 1-year, or lifetime), you unlock the following benefits:</p>
+            
+            <div class="benefit-card">
+                <h4>🚫 1. Ad-Free Experience</h4>
+                <p>Remove all advertisements from the app completely. Enjoy uninterrupted access to motivational content without any ads.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <h4>🎨 2. Access to All 50+ Premium Themes</h4>
+                <p>Unlock exclusive high-quality wallpapers and themes including:</p>
+                <ul>
+                    <li>Nature and Landscape themes</li>
+                    <li>Abstract and Artistic designs</li>
+                    <li>Seasonal themes (Spring, Summer, Autumn, Winter)</li>
+                    <li>Space and Galaxy backgrounds</li>
+                    <li>Minimalist and Pattern designs</li>
+                    <li>Gradient and Texture backgrounds</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-card">
+                <h4>📱 3. High-Quality Wallpapers</h4>
+                <p>Get access to full HD wallpapers optimized for your device. All premium themes are available in high resolution for the best visual experience.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <h4>💾 4. Direct Download and Share</h4>
+                <p>Download premium wallpapers directly to your device and share them with friends without any restrictions or watermarks.</p>
+            </div>
+            
+            <h3>Premium Subscription Plans:</h3>
+            <table>
+                <tr>
+                    <th>Plan</th>
+                    <th>Duration</th>
+                    <th>Benefits</th>
+                    <th>Price</th>
+                </tr>
+                <tr>
+                    <td>Basic</td>
+                    <td>6 Months</td>
+                    <td>Ad-free + All themes</td>
+                    <td>$2.99</td>
+                </tr>
+                <tr>
+                    <td>Popular</td>
+                    <td>1 Year</td>
+                    <td>Ad-free + All themes (BEST VALUE)</td>
+                    <td>$4.99</td>
+                </tr>
+                <tr>
+                    <td>Ultimate</td>
+                    <td>Lifetime</td>
+                    <td>Ad-free + All themes forever</td>
+                    <td>$9.99</td>
+                </tr>
+            </table>
+            
+            <h3>Important Notes:</h3>
+            <ul>
+                <li>All purchases are processed through Google Play Store</li>
+                <li>Subscriptions auto-renew unless canceled 24 hours before renewal</li>
+                <li>You can manage subscriptions in Google Play Store settings</li>
+                <li>Premium status is tied to your Google Account</li>
+                <li>Restore purchases feature available on all devices</li>
+            </ul>
+        </div>
+        
+        <h2>4. User Accounts</h2>
+        <p>While some features are available without registration, certain premium features may require account creation. You are responsible for:</p>
+        <ul>
+            <li>Maintaining the confidentiality of your account credentials</li>
+            <li>All activities that occur under your account</li>
+            <li>Immediately notifying us of any unauthorized use of your account</li>
+        </ul>
+        
+        <h2>5. In-App Purchases and Subscriptions</h2>
+        <h3>5.1 Billing and Renewal</h3>
+        <ul>
+            <li>Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period</li>
+            <li>You can manage subscriptions through Google Play Store settings</li>
+            <li>No refunds will be provided except as required by law</li>
+        </ul>
+        
+        <h3>5.2 Free Trial</h3>
+        <p>If offered, free trials automatically convert to paid subscriptions unless canceled before the trial period ends.</p>
+        
+        <div class="copyright-section">
+            <h2>6. Copyright and Content Disclaimer</h2>
+            <h3>6.1 No Ownership Claimed</h3>
+            <p><strong>JoshTechApps DOES NOT claim ownership, authorship, or copyright</strong> of any motivational quotes, articles, or content featured in this application. All textual content, including quotes and articles, are used for educational and inspirational purposes under fair use principles.</p>
+            
+            <h3>6.2 Content Sourcing and Attribution</h3>
+            <ul>
+                <li>Quotes are sourced from public domain, historical figures, and widely-circulated motivational sources</li>
+                <li>Articles reference publicly available research, studies, and commonly accepted principles</li>
+                <li>All content is properly attributed to original sources where identifiable</li>
+                <li>Author names used are for organizational purposes only</li>
+            </ul>
+            
+            <h3>6.3 Advertising and Revenue Disclosure</h3>
+            <p>This application contains advertising that supports:</p>
+            <ul>
+                <li>Application development and maintenance costs</li>
+                <li>Server infrastructure and hosting expenses</li>
+                <li>Ongoing updates and feature improvements</li>
+            </ul>
+            <p><strong>No revenue is attributed to content creation</strong> as we do not create or own the motivational content.</p>
+            
+            <h3>6.4 Fair Use Declaration</h3>
+            <p>This application operates under fair use principles for:</p>
+            <ul>
+                <li>Educational and transformative purposes</li>
+                <li>Creating new context and value from existing materials</li>
+                <li>Proper attribution to original sources where available</li>
+                <li>No negative impact on potential markets for original works</li>
+            </ul>
+        </div>
+        
+        <h2>7. Intellectual Property Rights</h2>
+        <p>All app design, software code, theme designs, and original graphics are owned by JoshTechApps and are protected by copyright laws.</p>
+        
+        <h2>8. Privacy Policy</h2>
+        <p>Your privacy is important to us. Please review our <a href="https://joashtech.github.io/MotivationalQuotesApp-private-policy/">Privacy Policy</a> which explains how we collect, use, and protect your personal information.</p>
+        
+        <h2>9. Third-Party Services</h2>
+        <p>The App may include:</p>
+        <ul>
+            <li>Third-party advertising networks</li>
+            <li>Analytics services (Google Analytics, Firebase)</li>
+            <li>Payment processors (Google Play Billing)</li>
+            <li>Social media sharing features</li>
+        </ul>
+        <p>These third-party services have their own terms and privacy policies.</p>
+        
+        <h2>10. Disclaimers and Limitations of Liability</h2>
+        <h3>10.1 No Warranty</h3>
+        <p>THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED.</p>
+        
+        <h3>10.2 Educational Purpose Only</h3>
+        <p>The content provided is STRICTLY for:</p>
+        <ul>
+            <li>Educational and learning purposes only</li>
+            <li>Personal inspiration and motivation</li>
+            <li>General informational use</li>
+        </ul>
+        <p>This content is NOT intended as:</p>
+        <ul>
+            <li>Professional medical, financial, or legal advice</li>
+            <li>Substitute for qualified professional consultation</li>
+            <li>Guarantee of any specific results or outcomes</li>
+        </ul>
+        
+        <h3>10.3 Limitation of Liability</h3>
+        <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, JOSHTECHAPPS SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM YOUR USE OF THE APP.</p>
+        
+        <h2>11. Changes to Terms</h2>
+        <p>We reserve the right to modify these Terms at any time. We will notify users of significant changes through app updates or notifications.</p>
+        
+        <h2>12. Governing Law</h2>
+        <p>These Terms shall be governed by the laws of the United States without regard to its conflict of law provisions.</p>
+        
+        <div class="agreement">
+            <p>By using the Motivational Quotes App, you acknowledge that you have read, understood, and agree to be bound by these Terms of Use.</p>
+        </div>
+        
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p>For copyright concerns, content removal requests, or legal inquiries:</p>
+            <p><strong>Email:</strong> <a href="mailto:contactjoshtech@gmail.com">contactjoshtech@gmail.com</a></p>
+            <p><strong>Response Time:</strong> We respond to all legitimate inquiries within 48 hours.</p>
+        </div>
+        
+        <footer>
+            <p>© 2024 JoshTechApps. All rights reserved.</p>
+            <p>Motivational Quotes App is developed and maintained by JoshTechApps.</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Update current date
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString('en-US', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+        });
+    </script>
+</body>
+</html>
